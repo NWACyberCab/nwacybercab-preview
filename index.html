@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RoboRide LLC | Autonomous Cybercab Rides &amp; Delivery in Northwest Arkansas</title>
 <meta name="description" content="RoboRide LLC is preparing to operate autonomous Tesla Cybercabs for rides and goods delivery across Northwest Arkansas: Bentonville, Rogers, Springdale, Fayetteville and beyond. Join the waitlist.">
 <meta name="theme-color" content="#0a0806">
@@ -95,7 +95,7 @@
   /* Responsive nav: CSS-driven so it keys off the real rendered width, not JS */
   [data-nav-mobile] { display: none; }
   [data-nav-desktop] a { white-space: nowrap; }
-  @media (max-width: 1280px) { [data-nav-desktop] { gap: 1.4rem !important; } }
+  @media (max-width: 1280px) { [data-nav-desktop] { gap: 1rem !important; } }
   [data-mobile-overlay] { display: none; }
   /* Mobile menu: opaque right-hand drawer under the header, dimmed backdrop behind it */
   [data-mobile-overlay] { position:fixed; left:0; right:0; bottom:0; top:var(--hh,4.8rem); z-index:99; background:rgba(0,0,0,.62); }
@@ -151,12 +151,13 @@
 <header style="position:fixed; top:0; left:0; right:0; z-index:100; display:flex; align-items:center; justify-content:space-between; padding:1.1rem clamp(1.25rem,4vw,3.5rem); background:rgba(10,8,6,0.9); backdrop-filter:blur(12px); border-bottom:0.5px solid rgba(255,255,255,.08);">
   <div style="font-family:'Sora',sans-serif; font-weight:700; font-size:1.4rem; color:#fff; letter-spacing:-0.02em;"><a href="#main" aria-label="RoboRide home" style="color:#fff; text-decoration:none; white-space:nowrap;"><img src="image/brand/roboride-logo-white.svg" width="30" height="30" alt="" style="display:inline-block;vertical-align:-6px;margin-right:.5rem">Robo<span style="color:#e8b74e;">Ride</span></a></div>
 
-  <nav aria-label="Primary" data-nav-desktop-wrap><ul data-nav-desktop="" style="display:flex; align-items:center; gap:2.2rem; list-style:none; margin:0; padding:0;">
+  <nav aria-label="Primary" data-nav-desktop-wrap><ul data-nav-desktop="" style="display:flex; align-items:center; gap:1.45rem; list-style:none; margin:0; padding:0;">
     <li><a href="#how" style="color:#a89c88; text-decoration:none; font-size:.85rem; letter-spacing:.06em; text-transform:uppercase;">Riders</a></li>
     <li><a href="businesses.html" style="color:#a89c88; text-decoration:none; font-size:.85rem; letter-spacing:.06em; text-transform:uppercase;">Businesses</a></li>
     <li><a href="service-area.html" style="color:#a89c88; text-decoration:none; font-size:.85rem; letter-spacing:.06em; text-transform:uppercase;">Service Area</a></li>
     <li><a href="safety.html" style="color:#a89c88; text-decoration:none; font-size:.85rem; letter-spacing:.06em; text-transform:uppercase;">Safety</a></li>
     <li><a href="about.html" style="color:#a89c88; text-decoration:none; font-size:.85rem; letter-spacing:.06em; text-transform:uppercase;">About</a></li>
+    <li><a href="viewroom.html" style="color:#a89c88; text-decoration:none; font-size:.85rem; letter-spacing:.06em; text-transform:uppercase;">Cybercab</a></li>
     <li><a href="#faq" style="color:#a89c88; text-decoration:none; font-size:.85rem; letter-spacing:.06em; text-transform:uppercase;">FAQ</a></li>
     <li><a href="#contact" style="color:#a89c88; text-decoration:none; font-size:.85rem; letter-spacing:.06em; text-transform:uppercase;">Contact</a></li>
     <li><a href="#signup" style="background:linear-gradient(135deg,#e8b74e,#c98f2b); color:#1a1206; padding:.55rem 1.4rem; border-radius:2rem; font-weight:600; font-size:.85rem; text-decoration:none;">Join Waitlist</a></li>
@@ -173,6 +174,7 @@
       <a href="service-area.html" onclick="{{ closeMobileMenu }}">Service Area</a>
       <a href="safety.html" onclick="{{ closeMobileMenu }}">Safety</a>
       <a href="about.html" onclick="{{ closeMobileMenu }}">About</a>
+      <a href="viewroom.html" onclick="{{ closeMobileMenu }}">Cybercab</a>
       <a href="#why-nwa" onclick="{{ closeMobileMenu }}">Why NWA</a>
       <a href="#updates" onclick="{{ closeMobileMenu }}">News</a>
       <a href="#faq" onclick="{{ closeMobileMenu }}">FAQ</a>
@@ -199,6 +201,7 @@
   <div data-hero-ctas="" style="position:relative; display:flex; gap:1rem; justify-content:center; flex-wrap:wrap; animation:fadeUp .8s .3s ease both; margin-bottom:2.5rem;">
     <a href="#signup" style="background:linear-gradient(135deg,#e8b74e,#c98f2b); color:#1a1206; border:none; padding:.85rem 2.2rem; border-radius:2rem; font-weight:600; font-size:.95rem; text-decoration:none; display:inline-block;">Join the Waitlist</a>
     <a href="businesses.html" style="background:transparent; color:#e8e4dc; border:0.5px solid rgba(255,255,255,.2); padding:.85rem 2.2rem; border-radius:2rem; font-weight:400; font-size:.95rem; text-decoration:none; display:inline-block;">For Businesses</a>
+    <a href="viewroom.html" style="background:transparent; color:#e8e4dc; border:0.5px solid rgba(255,255,255,.2); padding:.85rem 2.2rem; border-radius:2rem; font-weight:400; font-size:.95rem; text-decoration:none; display:inline-block;">Explore the Cybercab in 3D</a>
   </div>
 
   <sc-if value="{{ isHeroPhoto }}" hint-placeholder-val="{{ true }}">
@@ -430,15 +433,16 @@
 <section id="updates" data-screen-label="Updates" style="padding:0 clamp(1.25rem,4vw,3.5rem) clamp(3rem,8vw,4.5rem); max-width:900px; margin:0 auto;">
   <div style="font-size:.75rem; color:#e8b74e; letter-spacing:.12em; text-transform:uppercase; margin-bottom:.6rem; font-weight:500;">Latest updates</div>
   <h2 style="font-family:'Sora',sans-serif; font-size:clamp(1.8rem,4vw,2.6rem); font-weight:700; color:#fff; line-height:1.1; letter-spacing:-0.02em; margin:0 0 .9rem;">Cybercab &amp; Robotaxi <em style="font-style:normal; color:#e8b74e;">news.</em></h2>
-  <p style="color:#a89c88; font-size:.85rem; margin:0 0 1.1rem;">Tesla industry news from independent reporting, as of December 14, 2026. Not RoboRide announcements; RoboRide is not affiliated with Tesla.</p>
+  <p style="color:#a89c88; font-size:.85rem; margin:0 0 1.1rem;">Tesla industry news from independent reporting, as of December 23, 2026. Not RoboRide announcements; RoboRide is not affiliated with Tesla.</p>
   <ul style="list-style:none; margin:0; padding:0; border-bottom:0.5px solid rgba(255,255,255,.08);">
+      <li style="display:grid; grid-template-columns:minmax(0,7rem) 1fr; gap:.9rem; padding:.9rem 0; border-top:0.5px solid rgba(255,255,255,.08);"><span style="font-size:.75rem; color:#e8b74e; letter-spacing:.04em; text-transform:uppercase; padding-top:.15rem;">Dec 23, 2026</span><span style="font-size:.92rem; color:#e8e4dc; line-height:1.6;">Tesla delivered its first Cybercab to a private customer in Austin, and the car drove itself from Gigafactory Texas to the owner’s street. Tesla’s SI chief later posted a second privately owned Cybercab. Owner cars remain personal-use only, inside Tesla’s Robotaxi areas. <span style="font-size:.78rem; color:#a89c88;">(<a href="https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet" target="_blank" rel="noopener">The Verge</a> · <a href="https://www.motor1.com/news/820017/tesla-cybercab-first-driverless-delivery/" target="_blank" rel="noopener">Motor1</a> · <a href="https://x.com/aelluswamy/status/2135888810974298267" target="_blank" rel="noopener">Ashok Elluswamy on X</a>)</span></span></li>
       <li style="display:grid; grid-template-columns:minmax(0,7rem) 1fr; gap:.9rem; padding:.9rem 0; border-top:0.5px solid rgba(255,255,255,.08);"><span style="font-size:.75rem; color:#e8b74e; letter-spacing:.04em; text-transform:uppercase; padding-top:.15rem;">Dec 14, 2026</span><span style="font-size:.92rem; color:#e8e4dc; line-height:1.6;">Tesla opened two private Supercharger sites in Austin reserved for its Robotaxi fleet, with 96 and 24 stalls (120 total). They add no public charging. <span style="font-size:.78rem; color:#a89c88;">(<a href="https://teslanorth.com/2026/12/14/tesla-austin-robotaxi-only-superchargers-120-stalls/" target="_blank" rel="noopener">TeslaNorth</a>)</span></span></li>
       <li style="display:grid; grid-template-columns:minmax(0,7rem) 1fr; gap:.9rem; padding:.9rem 0; border-top:0.5px solid rgba(255,255,255,.08);"><span style="font-size:.75rem; color:#e8b74e; letter-spacing:.04em; text-transform:uppercase; padding-top:.15rem;">Dec 12, 2026</span><span style="font-size:.92rem; color:#e8e4dc; line-height:1.6;">Texas’s registry now lists 2,295 Tesla robotaxis (1,561 Cybercab, 734 Model Y) after a record 337 Cybercabs were added in one day. These are registrations, not cars in service. <span style="font-size:.78rem; color:#a89c88;">(<a href="https://www.tesla-mag.com/robotaxi-tesla-texas-2295-cybercab-1561/" target="_blank" rel="noopener">Tesla Mag</a>)</span></span></li>
-      <li style="display:grid; grid-template-columns:minmax(0,7rem) 1fr; gap:.9rem; padding:.9rem 0; border-top:0.5px solid rgba(255,255,255,.08);"><span style="font-size:.75rem; color:#e8b74e; letter-spacing:.04em; text-transform:uppercase; padding-top:.15rem;">Dec 10, 2026</span><span style="font-size:.92rem; color:#e8e4dc; line-height:1.6;">Cybercab rides launched in Miami, the first market outside Texas; Tesla’s official Robotaxi account says all Miami Cybercab rides are currently $5. Tesla’s Robotaxi lead said about 200 Cybercabs are active there, with about 100 more coming. Tesla’s live estimate counter passed 12 million miles the same day. <span style="font-size:.78rem; color:#a89c88;">(<a href="https://x.com/robotaxi/status/2131063801030336881" target="_blank" rel="noopener">Robotaxi on X</a> · <a href="https://www.notateslaapp.com/news/5177/tesla-launches-cybercab-rides-in-miami-for-just-5" target="_blank" rel="noopener">Not a Tesla App</a> · <a href="https://teslanorth.com/2026/12/10/teslas-robotaxi-counter-passes-12-million-estimated-miles/" target="_blank" rel="noopener">TeslaNorth</a>)</span></span></li>
   </ul>
   <details data-fsd-details="" style="margin-top:.6rem;">
-    <summary>See all updates (32 more)</summary>
+    <summary>See all updates (33 more)</summary>
     <ul style="list-style:none; margin:.4rem 0 0; padding:0;">
+      <li style="display:grid; grid-template-columns:minmax(0,7rem) 1fr; gap:1rem; padding:1.1rem 0; border-top:0.5px solid rgba(255,255,255,.08);"><span style="font-size:.78rem; color:#e8b74e; letter-spacing:.04em; text-transform:uppercase; padding-top:.15rem;">Dec 10, 2026</span><span style="font-size:.92rem; color:#e8e4dc; line-height:1.6;">Cybercab rides launched in Miami, the first market outside Texas; Tesla’s official Robotaxi account says all Miami Cybercab rides are currently $5. Tesla’s Robotaxi lead said about 200 Cybercabs are active there, with about 100 more coming. Tesla’s live estimate counter passed 12 million miles the same day. <span style="font-size:.78rem; color:#a89c88;">(<a href="https://x.com/robotaxi/status/2131063801030336881" target="_blank" rel="noopener">Robotaxi on X</a> · <a href="https://www.notateslaapp.com/news/5177/tesla-launches-cybercab-rides-in-miami-for-just-5" target="_blank" rel="noopener">Not a Tesla App</a> · <a href="https://teslanorth.com/2026/12/10/teslas-robotaxi-counter-passes-12-million-estimated-miles/" target="_blank" rel="noopener">TeslaNorth</a>)</span></span></li>
       <li style="display:grid; grid-template-columns:minmax(0,7rem) 1fr; gap:1rem; padding:1.1rem 0; border-top:0.5px solid rgba(255,255,255,.08);"><span style="font-size:.78rem; color:#e8b74e; letter-spacing:.04em; text-transform:uppercase; padding-top:.15rem;">Dec 3, 2026</span><span style="font-size:.92rem; color:#e8e4dc; line-height:1.6;">At its shareholder meeting, Tesla said there are over 1,000 Cybercabs in Texas and its fleet has driven over 10 million autonomous miles. Robotaxi runs in 8 cities, with Las Vegas, Jacksonville and Phoenix named next (no dates). <span style="font-size:.78rem; color:#a89c88;">(<a href="https://x.com/Tesla/status/2128604219531989330" target="_blank" rel="noopener">Tesla on X</a> · <a href="https://teslanorth.com/tesla-robotaxi-cybercab-guide/" target="_blank" rel="noopener">TeslaNorth</a>)</span></span></li>
       <li style="display:grid; grid-template-columns:minmax(0,7rem) 1fr; gap:1rem; padding:1.1rem 0; border-top:0.5px solid rgba(255,255,255,.08);"><span style="font-size:.78rem; color:#e8b74e; letter-spacing:.04em; text-transform:uppercase; padding-top:.15rem;">Dec 2, 2026</span><span style="font-size:.92rem; color:#e8e4dc; line-height:1.6;">Tesla’s official Robotaxi account said the service has passed 10 million autonomous miles. The live estimate counter on Tesla’s Robotaxi page starts at 10,159,095 miles as of 1 p.m. CT. Tesla’s dated Safety Report still stops at 3.1 million measured driverless miles through Oct 18. <span style="font-size:.78rem; color:#a89c88;">(<a href="https://x.com/robotaxi/status/2128215858518671511" target="_blank" rel="noopener">Robotaxi on X</a> · <a href="https://www.tesla.com/robotaxi" target="_blank" rel="noopener">Tesla Robotaxi page</a>)</span></span></li>
       <li style="display:grid; grid-template-columns:minmax(0,7rem) 1fr; gap:1rem; padding:1.1rem 0; border-top:0.5px solid rgba(255,255,255,.08);"><span style="font-size:.78rem; color:#e8b74e; letter-spacing:.04em; text-transform:uppercase; padding-top:.15rem;">Nov 26, 2026</span><span style="font-size:.92rem; color:#e8e4dc; line-height:1.6;">Texas’s registry now lists 1,841 Tesla robotaxis (1,107 Cybercab, 734 Model Y by VIN decode) after 285 Cybercabs were added in one day, the largest one-day Cybercab addition yet and the first time Cybercabs passed 1,000. These are registrations, not cars in service. <span style="font-size:.78rem; color:#a89c88;">(<a href="https://tracker.evwire.com/operators/tesla" target="_blank" rel="noopener">EVwire Robotaxi Tracker</a> · <a href="https://wheresthedriver.com/news/2026/11/27/tesla-texas-register-reaches-1841/" target="_blank" rel="noopener">Where’s the driver?</a>)</span></span></li>
@@ -583,6 +587,7 @@
       <h2 style="font-family:'Sora',sans-serif; font-weight:700; font-size:.8rem; color:#fff; letter-spacing:.08em; text-transform:uppercase; margin:0 0 1rem;">Company</h2>
       <ul style="list-style:none; display:flex; flex-direction:column; gap:.6rem; margin:0; padding:0;">
                 <li><a href="about.html" style="color:#a89c88; text-decoration:none; font-size:.875rem;">About &amp; Mission</a></li>
+        <li><a href="viewroom.html" style="color:#a89c88; text-decoration:none; font-size:.875rem;">Cybercab viewroom</a></li>
         <li><a href="about.html#roadmap" style="color:#a89c88; text-decoration:none; font-size:.875rem;">Launch Roadmap</a></li>
         <li><a href="safety.html" style="color:#a89c88; text-decoration:none; font-size:.875rem;">Safety &amp; Regulation</a></li>
         <li><a href="https://www.tesla.com/robotaxi/safety" target="_blank" rel="noopener" style="color:#a89c88; text-decoration:none; font-size:.875rem;">Tesla Robotaxi Safety Report</a></li>

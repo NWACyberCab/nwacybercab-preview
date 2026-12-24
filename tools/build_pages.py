@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Generates RoboRide's static sub-pages (shared header/footer). Run: python3 tools/build_pages.py
-index.html and privacy.html are hand-maintained and NOT generated here."""
+index.html, privacy.html content, and viewroom.html are hand-maintained and NOT generated here.
+viewroom.html is still linked from NAV and the footer."""
 import os, html, json, re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://www.nwaroboride.org/"
@@ -27,7 +28,8 @@ def x_link(cls="social-x"):
 def mail(key):
     return f'<a class="email" href="mailto:{EMAIL[key]}">{EMAIL[key]}</a>'
 NAV = [("index.html#how", "Riders", None), ("businesses.html", "Businesses", "businesses"), ("service-area.html", "Service Area", "service-area"),
-       ("safety.html", "Safety", "safety"), ("about.html", "About", "about"), ("index.html#faq", "FAQ", None), ("index.html#contact", "Contact", None)]
+       ("safety.html", "Safety", "safety"), ("about.html", "About", "about"), ("viewroom.html", "Cybercab", "viewroom"),
+       ("index.html#faq", "FAQ", None), ("index.html#contact", "Contact", None)]
 
 def ext(url, text):
     return f'<a href="{url}" target="_blank" rel="noopener">{text}</a>'
@@ -64,7 +66,8 @@ def page(slug, title, desc, body, extra_head=""):
 <link rel="preload" href="fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css">
-{extra_head}</head>
+{extra_head}<script data-goatcounter="https://decisivetv.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
@@ -91,7 +94,7 @@ def page(slug, title, desc, body, extra_head=""):
       </div>
       <div><h2>Riders</h2><ul><li><a href="index.html#how">How it will work</a></li><li><a href="service-area.html">Service area</a></li><li><a href="index.html#faq">FAQ</a></li><li><a href="index.html#signup">Join the waitlist</a></li></ul></div>
       <div><h2>Businesses</h2><ul><li><a href="businesses.html">Delivery &amp; business</a></li><li><a href="businesses.html#interest">Register interest</a></li></ul></div>
-      <div><h2>Company</h2><ul><li><a href="about.html">About &amp; mission</a></li><li><a href="about.html#roadmap">Launch roadmap</a></li><li><a href="safety.html">Safety &amp; regulation</a></li><li><a href="https://www.tesla.com/robotaxi/safety" target="_blank" rel="noopener">Tesla Robotaxi safety report</a></li><li><a href="press.html">Press kit</a></li><li><a href="privacy.html">Privacy Policy</a></li></ul></div>
+      <div><h2>Company</h2><ul><li><a href="about.html">About &amp; mission</a></li><li><a href="viewroom.html">Cybercab viewroom</a></li><li><a href="about.html#roadmap">Launch roadmap</a></li><li><a href="safety.html">Safety &amp; regulation</a></li><li><a href="https://www.tesla.com/robotaxi/safety" target="_blank" rel="noopener">Tesla Robotaxi safety report</a></li><li><a href="press.html">Press kit</a></li><li><a href="privacy.html">Privacy Policy</a></li></ul></div>
       <div><h2>Contact</h2><ul><li>{mail("hello")}</li><li><a href="index.html#contact">All contact options</a></li><li>{x_link()}</li><li>{fb_link()}</li><li>{ig_link()}</li></ul></div>
     </div>
     <div class="share-row"><button type="button" class="share-btn" data-share data-title="{html.escape(title)} | RoboRide"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7M16 6l-4-4-4 4M12 2v13"/></svg><span>Share this page</span></button><span class="share-status" role="status" aria-live="polite"></span></div>
